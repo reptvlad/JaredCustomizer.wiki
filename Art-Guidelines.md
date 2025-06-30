@@ -1,0 +1,1 @@
+< Guidelines on creating compatible assets for the customizer >
