@@ -19,9 +19,13 @@ Background scenery - customization of background, from simple images/full color 
 
 Expanded base customization - ability to change colors of the textures themselves, allowing to change things like color of the lineart or eyes, to fit better with other color change options and such.  
 
+Customization database - all options are more or less "hardcoded" in the prototype, meaning some options require additional manual specification of assets, linking and so on. Database of all customization options would allow for a script which just automatically fills out the menus and options, based on the values in the db.  
+
+(nice to have) Custom import - support for import/modding in of external texture and models. More or less self-explanatory, people can put their own stuff into customizer if they want something more of "their own". Additionally, can make the app easier to support going on, as updates could be done as "content packs" on top of the base program, instead of requiring to redownload it every time.
+
 (nice to have) 2D animated eyes and mouth - currently only simple texture swaps are possible, meaning that expression customization is quite limited, with either just "plain" options which stare directly in front with the two thousand yard stare for all of them, or having dozens, if not a hundred, of possible positions, including for possible different eyeshapes. Rigging those to have essentially 2D animations akin to Live2D would greatly expand customizability, and genuinely would elevate the project a lot.  
 Now, the obvious issue is the increased complexity - as it would mean that it's not only animated, but also the animation would need to support customization itself, which increases difficulty likely tenfold.  
 As for now, the reference to how it might work is this https://www.youtube.com/watch?v=ujNzklKkkZ8  
 Something to tackle and discuss once the project is further along in development.  
 
-(nice to have) "Irregular" Z depth sorting - basically make a physically impossible rendering of the head,similar to how Live2D Jared's head behaves (while there it's basically due to trying to imitate how several inline 3D spheres might rotate around, for this project it would be pretty much a stylistic choice for "oh shit, that's cool" value).
+(nice to have) "Irregular" Z depth sorting - basically make a "physically impossible" rendering of the head, similar to how Live2D Jared's head behaves (while there it's basically due to trying to imitate how several inline 3D spheres might rotate around, for this project it would be pretty much a stylistic choice for "oh shit, that's cool" value).
