@@ -23,7 +23,7 @@ Customization database - all options are more or less "hardcoded" in the prototy
 
 (nice to have) Custom import - support for import/modding in of external texture and models. More or less self-explanatory, people can put their own stuff into customizer if they want something more of "their own". Additionally, can make the app easier to support going on, as updates could be done as "content packs" on top of the base program, instead of requiring to redownload it every time.  
 
-(nice to have) Custom postprocess shaders - ties into previous feature, only expanded to accept custom written shader for post-process a-la ReShade, just with direct support in the app.
+(nice to have - suggestion by Ikxi) Custom postprocess shaders - ties into previous feature, only expanded to accept custom written shader for post-process a-la ReShade, just with direct support in the app.
 
 (nice to have) 2D animated eyes and mouth - currently only simple texture swaps are possible, meaning that expression customization is quite limited, with either just "plain" options which stare directly in front with the two thousand yard stare for all of them, or having dozens, if not a hundred, of possible positions, including for possible different eyeshapes. Rigging those to have essentially 2D animations akin to Live2D would greatly expand customizability, and genuinely would elevate the project a lot.  
 Now, the obvious issue is the increased complexity - as it would mean that it's not only animated, but also the animation would need to support customization itself, which increases difficulty likely tenfold.  
